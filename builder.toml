@@ -1,8 +1,8 @@
 description = 'Ubuntu 24.04 Noble Numbat tiny image with only Java buildpacks included. To use, specify buildpacks at build time.'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java-native-image:14.17.0'
-version = '14.17.0'
+uri = 'docker://docker.io/paketobuildpacks/java-native-image:15.0.0'
+version = '15.0.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/java:23.0.0'
@@ -14,7 +14,7 @@ version = '0.21.32'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java-native-image'
-version = '14.17.0'
+version = '15.0.0'
 
 [[order]]
 [[order.group]]
@@ -23,8 +23,8 @@ version = '23.0.0'
 
 [stack]
 id = 'io.buildpacks.stacks.noble'
-build-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.172'
-run-image = 'docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.172'
+build-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.173'
+run-image = 'docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.173'
 
 [[targets]]
 os = 'linux'
