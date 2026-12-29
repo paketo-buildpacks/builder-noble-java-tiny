@@ -23,8 +23,8 @@ version = '25.1.0'
 
 [stack]
 id = 'io.buildpacks.stacks.noble'
-build-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.182'
-run-image = 'docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.182'
+build-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.183'
+run-image = 'docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.183'
 
 [[targets]]
 os = 'linux'
