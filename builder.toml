@@ -5,8 +5,8 @@ uri = 'docker://docker.io/paketobuildpacks/java-native-image:16.1.0'
 version = '16.1.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:25.1.0'
-version = '25.1.0'
+uri = 'docker://docker.io/paketobuildpacks/java:25.2.0'
+version = '25.2.0'
 
 [lifecycle]
 version = '0.21.32'
@@ -19,7 +19,7 @@ version = '16.1.0'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '25.1.0'
+version = '25.2.0'
 
 [stack]
 id = 'io.buildpacks.stacks.noble'
